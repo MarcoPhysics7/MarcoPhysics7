@@ -3,7 +3,7 @@
 **Master's student in Physics at the University of Milan (Unimi)**, working where physics meets computation:
 Monte Carlo methods, numerical simulation and machine learning applied to physical and real-world data.
 
-- 🔬 **Interests:** computational physics, statistical mechanics, quantum optics, machine learning
+- 🔬 **Interests:** computational physics, statistical mechanics, quantum physics, machine learning
 - 🧠 **Currently working on:** deep learning for fraud detection on the Bitcoin network
 - 🎓 **Bachelor's thesis:** machine-learning classification of Wigner functions for quantum state tomography
 
